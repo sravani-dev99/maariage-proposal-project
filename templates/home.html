@@ -1,0 +1,71 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Marriage Proposal</title>
+    <style>
+        body{
+            font-family: Arial;
+            text-align:center;
+            background: #fff5f7;
+            margin:0;
+            padding:0;
+        }
+
+        .navbar{
+            background:black;
+            padding:15px;
+        }
+
+        .navbar a{
+            color:white;
+            text-decoration:none;
+            margin:20px;
+            font-size:18px;
+        }
+
+        .card{
+            margin-top:50px;
+        }
+
+        img{
+            width:200px;
+            height:200px;
+            border-radius:50%;
+        }
+
+        h1{
+            color:#d63384;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="navbar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Gallery</a>
+    <a href="#">Contact</a>
+</div>
+
+<div class="card">
+    <h1>💍 Marriage Proposal</h1>
+
+    <img src="{% static 'images/profile.jpg' %}" width="200">
+    <h2>Name        :  Bommidi Narayana Varma</h2>
+    <p>Age          : 29</p>
+    <p>Profession   : Software job</p>
+    <p>Salary       : 11 LPA</p>
+    <p>Location     : Hyderabad</p>
+    <p>Height       : 5.9</p>
+    <p>color        : white</p>
+    <p>Father name  : Adinarayana</p>
+    <p>Mother name  : parvathi</p>
+    <p>Caste        : agnikhulakshatriyas</p>
+    <p>Native place : kakinada ,jaganaickpur,Andhrapradesh</p>
+    <p>Contact      : 9652897655</p>
+</div>
+
+</body>
+</html>
